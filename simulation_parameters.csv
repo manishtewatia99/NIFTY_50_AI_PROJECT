@@ -1,0 +1,2 @@
+Initial_Capital_INR,Capital_Allocated_Per_Trade_INR,Hard_Stop_Loss_Cap_INR,Min_Target_INR,Allow_Trailing_Runners,Max_Trades_Per_Day,Brokerage_Taxes_Per_Trade_INR
+100000.0,20000.0,5000.0,10000.0,True,1,50.0

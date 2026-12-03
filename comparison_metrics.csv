@@ -1,0 +1,3 @@
+Strategy,Total Trades,Wins,Losses,Win Rate (%),Profit Factor,Gross Profit (Pts),Gross Loss (Pts),Net PnL (Pts),Max Drawdown (Pts),Expectancy (Pts),Trade Sharpe
+Original (Rule-Based),112,35,77,31.25,1.04,5633.4,5438.24,195.16,1431.77,1.74,0.18
+ML-Filtered (Random Forest),53,20,33,37.74,1.22,3518.2,2877.4,640.79,821.32,12.09,1.22

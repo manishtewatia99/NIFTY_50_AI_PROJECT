@@ -1,0 +1,16 @@
+======================================================
+NIFTY 50 EXPLORATORY DATA ANALYSIS STATISTICAL SUMMARY
+======================================================
+Total Hourly Bars Analyzed : 5084
+Date Range                 : 2023-12-08 09:15:00+05:30 to 2026-11-23 15:15:00+05:30
+Lowest Index Level         : 20769.85
+Highest Index Level        : 26372.85
+Latest Close Price         : 25366.40
+
+RETURN & VOLATILITY CHARACTERISTICS:
+Mean Hourly Return         : 0.0037%
+Hourly Standard Deviation  : 0.3118%
+Annualized Volatility      : 12.37%
+Skewness (Asymmetry)       : -0.6372 (Left-skewed/Crash risk)
+Kurtosis (Tail Risk)       : 23.1000 (Leptokurtic / Fat Tails)
+======================================================
